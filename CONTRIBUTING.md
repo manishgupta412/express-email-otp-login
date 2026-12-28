@@ -42,6 +42,7 @@ Open http://localhost:3000/login. The SQLite database is created at `./data/app.
 
 ```bash
 npm test            # vitest, no credentials needed
+npm run test:e2e    # Playwright browser tests (npx playwright install chromium once)
 npm run lint        # Biome
 npm run typecheck
 npm run build
