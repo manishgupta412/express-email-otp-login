@@ -327,6 +327,7 @@ The limits live in code as named constants: `RATE_LIMITS` in [`src/auth/rateLimi
 
 ```bash
 npm test             # vitest, no credentials needed
+npm run test:e2e     # Playwright headless Chromium (install once with npx playwright install chromium)
 npm run typecheck
 npm run build
 ```
@@ -341,6 +342,7 @@ The email layer is replaced by a fake that records each email, and the tests rea
 - **Secrets:** no plaintext codes, tokens, links or session ids in the database or the logs.
 - **Sessions:** logout, session expiry and the `/dashboard` redirect.
 - **Hardening:** HTML escaping, the cross-origin check and security headers.
+- **Browser flows:** code and magic-link sign-ins in headless Chromium, with JavaScript enabled and disabled.
 
 ### Testing and known limitations
 
